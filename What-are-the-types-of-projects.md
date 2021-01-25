@@ -80,7 +80,9 @@ Private projects have tiles with an upload icon. e.g.
   * **Resources Folder**: Local path is `Assets/StreamingAssets/UserProjects/VolumeRenderingResources/<fileName>/`.
     * e.g. `Assets/StreamingAssets/UserProjects/VolumeRenderingResources/e713c9bc2c77fb6b0a19a81ef814ca9d/`.
 
-* Since these projects are not shipped with Microscape, they can be in any one of 3 states,
+### What are the states in which a private project can be present?
+
+Since private projects are not shipped with Microscape, they can be present in any one of the 3 states - **State 1**, **State 2**, or **State 3**.
  
 <table>
     <thead>
