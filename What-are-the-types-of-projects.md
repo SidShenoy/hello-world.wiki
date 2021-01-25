@@ -36,6 +36,8 @@ Before we discuss further, it is important to understand that projects can be in
     </tbody>
 </table>
 
+* There is also a unique state for public projects in which the tile has a green boundary and no upload icon. This is like **State 1** but without the upload icon. So let's call this **State 4**.
+
 ## Public Projects
 
 Public projects have tiles with a green boundary and no upload icon. e.g.
@@ -56,7 +58,7 @@ Public projects have tiles with a green boundary and no upload icon. e.g.
 
 ### What are the states in which a public project can be present?
 
-A public project can only be present in **State 1**.
+A public project can only be present in **State 4**.
 
 ## Private Projects
 
